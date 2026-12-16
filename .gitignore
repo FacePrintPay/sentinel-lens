@@ -16,3 +16,8 @@
 .cxx
 local.properties
 /app/release/*
+.vercel
+node_modules/
+*.bak
+*.log
+__pycache__/
